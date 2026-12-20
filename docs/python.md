@@ -48,7 +48,7 @@ echo "export PYTHONPATH=\${PYTHONPATH}:${PWD}" >> tflite_micro/venv/bin/activate
 cd tflite_micro
 source venv/bin/activate
 pip install --upgrade pip
-pip install -r third_party/python_requirements.txt
+pip install -r python/python_requirements_3_11.txt
 
 # (Optional)
 pip install ipython

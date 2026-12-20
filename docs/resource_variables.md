@@ -17,7 +17,7 @@ https://github.com/ekalinin/github-markdown-toc#auto-insert-and-update-toc
 # Resource Variables
 
 This doc outlines how to use the TFLite Micro Resource Variables class to use
-the VAR_HANDLE, ASSIGN_RESOURCE and READ_RESOURCE operators. This feature is
+the VAR_HANDLE, ASSIGN_VARIABLE and READ_VARIABLE operators. This feature is
 optional in order to prevent binary bloat on resource constrained systems.
 
 ## API
