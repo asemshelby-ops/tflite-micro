@@ -35,8 +35,8 @@ The C++ Tool/binary will write a debugging file to the path provide in
 ##### Command bazel/blaze:
 
 ```
- bazel run tensorflow/lite/micro/tools:layer_cc -- \
-    </path/to/input_model.tflite>
+ bazel run tensorflow/lite/micro/tools:layer_by_layer_output_tool -- \
+    </path/to/input_model.tflite> \
    </path/to/output.file_name>
 ```
 
